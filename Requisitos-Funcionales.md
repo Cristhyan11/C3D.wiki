@@ -1,16 +1,16 @@
 ## 1. Como bibliotecario (Administrador):
-* Permitir agregar nuevos libros al catálogo.
-* Registrar múltiples ejemplares de un mismo título.
-* Actualizar la información de un libro existente.
-* Eliminar registros de libros cuando sea necesario.
-* Buscar libros mediante filtros (título, autor, categoría, disponibilidad).
-* Modificar el estado de un libro (disponible, en préstamo).
-* Permitir revisar la información de los usuarios.
-* Bloquear usuarios con multas o retrasos en la devolución de libros.
-* Desbloquear usuarios cuando hayan regularizado su situación.
-* Registrar préstamos de libros a usuarios y establecer fechas de vencimiento.
-* Verificar si un usuario tiene multas o retrasos antes de realizar un préstamo.
-* Mantener un historial de préstamos y devoluciones.
+* 	Permitir agregar nuevos libros al catálogo.
+* 	Registrar múltiples ejemplares de un mismo título.
+* 	Actualizar la información de un libro existente.
+* 	Eliminar registros de libros cuando sea necesario.
+* 	Buscar libros mediante filtros (título, autor, categoría, disponibilidad).
+* 	Modificar el estado de un libro (disponible, en préstamo).
+* 	Permitir revisar la información de los usuarios.
+* 	Bloquear usuarios con multas o retrasos en la devolución de libros.
+* 	Desbloquear usuarios cuando hayan regularizado su situación.
+* 	Registrar préstamos de libros a usuarios y establecer fechas de vencimiento.
+* 	Verificar si un usuario tiene multas o retrasos antes de realizar un préstamo.
+* 	Mantener un historial de préstamos y devoluciones.
 ## 2. Como estudiante:
 * Visualizar libros disponibles.
 * Realizar búsquedas mediante filtros (título, autor, categoría, disponibilidad).
