@@ -48,6 +48,12 @@ Realizar la estimación colaborativa de la **historia de usuario base** utilizan
 
 - Mockup de HU1: https://drive.google.com/drive/folders/1KuzfYD_5un-U-962pv1AOuAnMKnFq7eJ?usp=sharing
 - Documento de soporte: https://unicatolica-team-jts3wdem.atlassian.net/browse/C3D-3?atlOrigin=eyJpIjoiY2YxNzg1ZTIzY2VmNDNkMzhiMjFmN2E3YWRjZGQ4MjQiLCJwIjoiaiJ9
+- Grabación de estimación historia de usuario base:
+  * Estimar la complejidad o esfuerzo relativo de la historia base (HU1 - Registro de libros), usando puntos de historia
+    https://app.planitpoker.com/room/BfLWTh3pBpcz46LFew58EIxrD3Vn9alT
+
+  * Estimación en una duración realista en horas de trabajo
+    https://app.planitpoker.com/room/jXe0RETYLMs4kmC5EYntjfQ3NyEOpUK1
 
 ---
 
