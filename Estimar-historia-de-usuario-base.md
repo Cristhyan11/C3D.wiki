@@ -55,6 +55,7 @@ Realizar la estimación colaborativa de la **historia de usuario base** utilizan
   * Estimación en una duración realista en horas de trabajo
     https://app.planitpoker.com/room/jXe0RETYLMs4kmC5EYntjfQ3NyEOpUK1
 
+- Documento word con todos los pasos pedidos en la moodle: https://docs.google.com/document/d/1Yd1DVuB9f2awztRQgkBxJgHh1L9yUpjp/edit?usp=sharing&ouid=108477283618204857255&rtpof=true&sd=true
 ---
 
 ## ✅ Conclusión
