@@ -51,8 +51,8 @@ Realizar la estimación colaborativa de la **historia de usuario base** utilizan
 - [📌 Historia HU1 en Jira](https://unicatolica-team-jts3wdem.atlassian.net/browse/C3D-3?atlOrigin=eyJpIjoiY2YxNzg1ZTIzY2VmNDNkMzhiMjFmN2E3YWRjZGQ4MjQiLCJwIjoiaiJ9)
 
 ### 🎥 Grabación de Estimaciones
-- 🧮 [Estimación en puntos de historia (PlanITPoker)](https://app.planitpoker.com/room/BfLWTh3pBpcz46LFew58EIxrD3Vn9alT)
-- ⏱️ [Estimación en horas (PlanITPoker)](https://app.planitpoker.com/room/jXe0RETYLMs4kmC5EYntjfQ3NyEOpUK1)
+- 🧮 [Estimación en puntos de historia (PlanITPoker)](https://drive.google.com/drive/folders/1l72Wb05OIRgTg1ha3-zk55Js-3d38fDW?usp=drive_link)
+- ⏱️ [Estimación en horas (PlanITPoker)](https://drive.google.com/drive/folders/1l72Wb05OIRgTg1ha3-zk55Js-3d38fDW?usp=drive_link)
 
 ### 📊 Velocidad del Equipo
 - [📈 Documento Excel - Velocidad del equipo](https://docs.google.com/spreadsheets/d/11xReBsRDlS4VVxViNFCp5VZ6thlffrfL/edit?usp=sharing)
