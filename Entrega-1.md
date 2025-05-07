@@ -1,7 +1,7 @@
 ## 🧩 Listado de historias de usuario a desarrollar durante la fase de implementación.
 
-HU-000. Registro de Libros
-HU-001. Modificación y Eliminación de Libros
+*   HU-000. Registro de Libros
+*   HU-001. Modificación y Eliminación de Libros
 
 ---
 
