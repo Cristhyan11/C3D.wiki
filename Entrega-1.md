@@ -1,7 +1,3 @@
-# 📝 Resumen de Sesión de Estimación – Proyecto: Sistema de Biblioteca 📚
-
----
-
 ## 🧩 Listado de historias de usuario a desarrollar durante la fase de implementación.
 
 HU-000. Registro de Libros
